@@ -1,6 +1,9 @@
 # Playwright Automation Examples - UI Test Automation
 
 This repository contains automated UI test examples built with **Playwright** and **TypeScript**.
+Report_Example:
+<img width="1242" height="873" alt="image" src="https://github.com/user-attachments/assets/47a1db25-4f23-4fdb-9292-049482334bb3" />
+
 
 The test scenario automates an end-to-end e-commerce flow on **Amazon.com.tr** using **Playwright** with **TypeScript** following the **Page Object Model (POM)** design pattern.
 
